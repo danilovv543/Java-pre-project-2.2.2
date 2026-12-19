@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="https://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Car</title>
+</head>
+<body>
+    <h2>Car Directory</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Model</th>
+                <th>Max Speed</th>
+                <th>Series</th>
+            </tr>
+        </thead>
+        <tbody>
+        <tr th:each="car : ${cars}">
+            <td th:text="${car.model}"></td>
+            <td th:text="${car.topSpeed}"></td>
+            <td th:text="${car.series}"></td>
+        </tr>
+        </tbody>
+    </table>
+</body>
+</html>
